@@ -4,80 +4,111 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lunch nära Bohusgatan</title>
+<meta name="theme-color" content="#5a3d26">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#140c0a);--ink:light-dark(#1a1210,#f6ece8);--mute:light-dark(#6b5d58,#b9a8a2);--red:light-dark(#d93a22,#c2331d);--card:light-dark(#fbf5f2,#22150f);--line:light-dark(#eadbd5,#3a2620);--ok:light-dark(#11704a,#5fd3a0);--warn:light-dark(#a3410f,#ff9b66)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--board:#24302a;--chalk:#f3f1e7;--dim:#b9c2b5;--gf:#9fe3a8;--veg:#a6d8ff;--pork:#ffb38a;--wood:#5a3d26;--pin:#d8443a}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+html{background:var(--wood)}
+body{margin:0;color:var(--chalk);font:18px/1.5 Kalam,"Comic Sans MS","Segoe Print",cursive;overflow-x:clip;
+background:
+ radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.07),transparent 50%),
+ radial-gradient(ellipse at 80% 70%,rgba(255,255,255,.05),transparent 55%),
+ repeating-linear-gradient(115deg,rgba(255,255,255,.012) 0 2px,transparent 2px 6px),
+ var(--board);
+border:14px solid var(--wood);border-image:linear-gradient(135deg,#7a5434,#4a3020 40%,#6b4a2e 70%,#3e2818) 1;min-height:100vh}
+h1,h2{font-family:"Caveat Brush",Kalam,cursive;font-weight:400;line-height:1.05;margin:0}
 a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.chalk{text-shadow:0 0 1px rgba(255,255,255,.6),0 0 6px rgba(255,255,255,.12)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-header{background:var(--red);color:#fff;padding:36px 0 28px}
-header h1{font-size:clamp(34px,7vw,52px);font-weight:800}
-header p{margin:8px 0 0;font-size:17px;opacity:.95}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.filters button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
-.filters button[aria-pressed=true]{background:#fff;color:#b52b16}
-.filters button:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+header{padding:30px 0 10px;text-align:center}
+header h1{font-size:clamp(44px,10vw,76px)}
+header .sub{color:var(--dim);font-size:19px;margin-top:4px}
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:22px 0 6px}
+.filters button{font:700 17px Kalam,cursive;min-height:44px;padding:4px 18px;border:0;cursor:pointer;color:#2b2b2b;background:#f4f1e6;border-radius:10px 14px 12px 16px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.12);opacity:.55;transform:rotate(-1.5deg)}
+.filters button:nth-child(2){background:#cdeed3;transform:rotate(1deg)}
+.filters button:nth-child(3){background:#ffd8c2;transform:rotate(-.5deg)}
+.filters button:nth-child(4){background:#cfe8ff;transform:rotate(1.5deg)}
+.filters button[aria-pressed=true]{opacity:1;box-shadow:0 0 0 3px var(--chalk)}
+.filters button:focus-visible{outline:3px dashed var(--chalk);outline-offset:4px}
 </style>
-<header><div class="wrap">
-<h1>Lunch nära Bohusgatan</h1>
-<p id="day">Uppdateras måndagar och torsdagar strax före 11.</p>
+<header class="wrap">
+<h1 class="chalk">Dagens lunch</h1>
+<div class="sub" id="day">nära Bohusgatan · uppdateras måndagar och torsdagar</div>
 <div class="filters" role="group" aria-label="Filter">
-<button id="f-all" aria-pressed="true">Alla rätter</button>
+<button id="f-all" aria-pressed="true">Allt</button>
 <button id="f-GF" aria-pressed="false">Glutenfritt</button>
 <button id="f-nopork" aria-pressed="false">Utan fläsk</button>
 <button id="f-veg" aria-pressed="false">Vegetariskt</button>
 </div>
-</div></header>
+</header>
 <style>
-main{padding:28px 0 48px}
-section{margin-bottom:36px}
-section h2{font-size:26px;font-weight:800;margin-bottom:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-.card h3{font-size:21px;font-weight:800}
-.meta{color:var(--mute);font-size:14px;margin:6px 0 10px;display:flex;flex-wrap:wrap;gap:4px 12px}
-.card ul{list-style:none;margin:0;padding:0}
-.card li{padding:8px 0;border-top:1px solid var(--line)}
-.card li.hide{display:none}
-.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:1px}
-.t-GF{background:var(--ok);color:var(--bg)}.t-veg{background:transparent;border:1px solid var(--ok);color:var(--ok)}.t-fläsk{background:var(--warn);color:var(--bg)}
-.note{font-size:14px;color:var(--mute);margin-top:10px}
-.gl{font-size:14px;font-weight:600}
-.empty{color:var(--mute)}
-.foot{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:16px}
-.tips{font-size:17px;background:var(--card);border-left:4px solid var(--red);padding:12px 16px;border-radius:6px}
+main{padding:18px 0 40px}
+section{margin-bottom:38px}
+section h2{font-size:38px;margin:0 0 16px;display:inline-block;border-bottom:3px solid rgba(243,241,231,.5);border-radius:0 0 40% 10%/0 0 6px 3px}
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px 22px;padding-top:8px}
+.note{position:relative;color:#2a2620;padding:26px 18px 18px;border-radius:2px;box-shadow:0 10px 18px rgba(0,0,0,.35),0 2px 4px rgba(0,0,0,.25)}
+.note:nth-child(3n+1){background:#fff4b8;transform:rotate(-1.4deg)}
+.note:nth-child(3n+2){background:#ffd6de;transform:rotate(1.1deg)}
+.note:nth-child(3n+3){background:#d4ecff;transform:rotate(-.6deg)}
+.note::before{content:"";position:absolute;top:-9px;left:50%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff8a80,var(--pin) 55%,#8e1f18);box-shadow:0 3px 4px rgba(0,0,0,.4)}
+.note h3,.item h3{font:400 30px/1.05 "Caveat Brush",Kalam,cursive;margin:0}
+.meta{font-size:15px;opacity:.8;margin:4px 0 8px;display:flex;flex-wrap:wrap;gap:2px 12px}
+ul{list-style:none;margin:0;padding:0}
+li{padding:6px 0;border-top:1px dashed rgba(0,0,0,.2)}
+li.hide{display:none}
+.tag{display:inline-block;font:700 13px/1.4 Kalam,cursive;padding:0 7px;margin-left:6px;border:2px solid;border-radius:9px 12px 10px 13px;vertical-align:1px;white-space:nowrap}
+.note .t-GF{color:#1d6b2a}.note .t-veg{color:#1b5d93}.note .t-fläsk{color:#a8441a}
+.item .t-GF{color:var(--gf)}.item .t-veg{color:var(--veg)}.item .t-fläsk{color:var(--pork)}
+.small{font-size:15px;margin-top:8px}
+.btn{display:inline-block;margin-top:10px;font-weight:700;text-decoration:none;padding:6px 14px;border:2px solid currentColor;border-radius:12px 16px 10px 14px}
+.btn:focus-visible{outline:3px dashed currentColor;outline-offset:3px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:8px 40px}
+.item{padding:14px 0;border-bottom:2px dashed rgba(243,241,231,.25)}
+.item h3{color:var(--chalk)}
+.item .meta,.item .small{color:var(--dim);opacity:1}
+.item li{border-top:1px dashed rgba(243,241,231,.15)}
+.tips{font-size:21px;text-align:center;padding:14px 18px;border:3px dashed rgba(243,241,231,.45);border-radius:18px 26px 20px 24px}
+.empty{color:var(--dim);text-align:center;font-size:21px;padding:30px 0}
+footer{color:var(--dim);font-size:15px;text-align:center;padding:0 18px 30px}
 </style>
 <main class="wrap">
-<div id="out"><p class="empty">Inga menyer publicerade ännu.</p></div>
-<p class="foot">Allergiuppgifterna kommer från restaurangernas egna menyer. Bekräfta alltid glutenfritt med personalen på plats.</p>
+<div id="out"><p class="empty chalk">Kritan är framme – menyerna kommer snart.</p></div>
 </main>
+<footer>Allergiuppgifterna kommer från restaurangernas egna menyer. Bekräfta alltid glutenfritt med personalen på plats.</footer>
 <script>
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let D={places:[]};
-let F='all';
+let D={places:[]},F='all';
 try{F=localStorage.getItem('lunchF')||'all'}catch(e){}
-const S=[['fav','Favoriter'],['best','Bäst för sällskapet'],['other','Övriga']];
 const ok=d=>{const t=d.tags||[];return F==='all'||(F==='nopork'?!t.includes('fläsk'):t.includes(F))};
-const card=p=>`<article class="card"><h3>${esc(p.name)}</h3><div class="meta">${p.walk?`<span>${esc(p.walk)} min promenad</span>`:''}${p.price?`<span>${esc(p.price)}</span>`:''}${p.hours?`<span>${esc(p.hours)}</span>`:''}</div>${(p.dishes||[]).length?`<ul>${p.dishes.map(d=>`<li class="${ok(d)?'':'hide'}">${esc(d.text)}${(d.tags||[]).map(t=>`<span class="tag t-${esc(t)}">${esc(t)}</span>`).join('')}</li>`).join('')}</ul>`:''}${p.gluten?`<div class="gl">Gluten: ${esc(p.gluten)}</div>`:''}${p.note?`<div class="note">${esc(p.note)}</div>`:''}${p.url?`<div class="note"><a href="${esc(p.url)}" target="_blank" rel="noopener">Se menyn</a></div>`:''}</article>`;
+const meta=p=>`<div class="meta">${p.walk?`<span>${esc(p.walk)} min promenad</span>`:''}${p.price?`<span>${esc(p.price)}</span>`:''}${p.hours?`<span>${esc(p.hours)}</span>`:''}</div>`;
+const dishes=p=>(p.dishes||[]).length?`<ul>${p.dishes.map(d=>`<li class="${ok(d)?'':'hide'}">${esc(d.text)}${(d.tags||[]).map(t=>`<span class="tag t-${esc(t)}">${esc(t)}</span>`).join('')}</li>`).join('')}</ul>`:'';
+const extra=p=>`${p.gluten?`<div class="small">Gluten: ${esc(p.gluten)}</div>`:''}${p.note?`<div class="small">${esc(p.note)}</div>`:''}${p.url?`<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">Se menyn →</a>`:''}`;
+const note=p=>`<article class="note"><h3>${esc(p.name)}</h3>${meta(p)}${dishes(p)}${extra(p)}</article>`;
+const item=p=>`<article class="item"><h3>${esc(p.name)}</h3>${meta(p)}${dishes(p)}${extra(p)}</article>`;
 function render(){
 document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b.id==='f-'+F));
 if(D.day)document.getElementById('day').textContent=D.day+(D.updated?' · uppdaterad '+D.updated:'');
-const html=S.map(([k,t])=>{const ps=(D.places||[]).filter(p=>p.section===k);return ps.length?`<section><h2>${t}</h2><div class="grid">${ps.map(card).join('')}</div></section>`:''}).join('');
-document.getElementById('out').innerHTML=(html||'<p class="empty">Inga menyer publicerade ännu.</p>')+(D.tips?`<section><p class="tips">${esc(D.tips)}</p></section>`:'');
+const by=k=>(D.places||[]).filter(p=>p.section===k);
+const fav=by('fav'),best=by('best'),other=by('other');
+let h='';
+if(fav.length)h+=`<section><h2 class="chalk">Favoriterna</h2><div class="notes">${fav.map(note).join('')}</div></section>`;
+if(best.length)h+=`<section><h2 class="chalk">Bäst för sällskapet</h2><div class="list">${best.map(item).join('')}</div></section>`;
+if(other.length)h+=`<section><h2 class="chalk">Resten av kvarteret</h2><div class="list">${other.map(item).join('')}</div></section>`;
+if(D.tips)h+=`<section><p class="tips chalk">${esc(D.tips)}</p></section>`;
+document.getElementById('out').innerHTML=h||'<p class="empty chalk">Kritan är framme – menyerna kommer snart.</p>';
 }
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{F=b.id.slice(2);try{localStorage.setItem('lunchF',F)}catch(e){}render()}));
 render();
-fetch('data.json?'+Date.now()).then(r=>r.json()).then(j=>{D=j;render()}).catch(()=>{document.getElementById('out').innerHTML='<p class="empty">Kunde inte ladda menyerna.</p>'});
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(j=>{D=j;render()}).catch(()=>{document.getElementById('out').innerHTML='<p class="empty chalk">Kunde inte läsa tavlan just nu.</p>'});
 }
 </script>
 </body>
