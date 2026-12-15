@@ -101,8 +101,8 @@ const by=k=>(D.places||[]).filter(p=>p.section===k);
 const fav=by('fav'),best=by('best'),other=by('other');
 let h='';
 if(fav.length)h+=`<section><h2 class="chalk">Favoriterna</h2><div class="notes">${fav.map(note).join('')}</div></section>`;
-if(best.length)h+=`<section><h2 class="chalk">Bäst för sällskapet</h2><div class="list">${best.map(item).join('')}</div></section>`;
-if(other.length)h+=`<section><h2 class="chalk">Resten av kvarteret</h2><div class="list">${other.map(item).join('')}</div></section>`;
+if(best.length)h+=`<section><h2 class="chalk">Bäst för sällskapet</h2><div class="notes">${best.map(note).join('')}</div></section>`;
+if(other.length)h+=`<section><h2 class="chalk">Resten av kvarteret</h2><div class="notes">${other.map(note).join('')}</div></section>`;
 if(D.tips)h+=`<section><p class="tips chalk">${esc(D.tips)}</p></section>`;
 document.getElementById('out').innerHTML=h||'<p class="empty chalk">Kritan är framme – menyerna kommer snart.</p>';
 }
