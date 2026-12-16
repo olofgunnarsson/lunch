@@ -1,7 +1,7 @@
 {
- "updated": "14:00",
- "day": "Måndag 14 december",
- "tips": "Ingen restaurang märker någon av dagens rätter som glutenfri, så fråga personalen överallt. Hildas serverar karréflakes (fläsk) men har kyckling och en vegetarisk grönsaksgratäng som alternativ.",
+ "updated": "10:40",
+ "day": "Onsdag 16 december",
+ "tips": "Ingen restaurang märker någon av dagens rätter som glutenfri, så fråga personalen överallt. Glenn har citronkyckling och laxfärsbiff utan fläsk, och Hildas har gulasch och rödbetspaj som alternativ till fläskschnitzeln.",
  "places": [
   {
    "name": "Hildas Restaurang",
@@ -11,20 +11,20 @@
    "hours": "11–14",
    "url": "https://www.menydags.se/restaurang/hildas-restaurang/lunch",
    "gluten": "fråga personalen",
-   "note": "Lunchbuffé med salladsbuffé, hembakat bröd, kaffe och kaka. Tillbehör: pommes frites, gurk- och tomatsallad, vitkålssallad, fetaostcrème, kebabsås, bulgursallad och het tomatsås. Allergener anges bara för gratängen.",
+   "note": "Lunchbuffé med salladsbuffé, egenbakat bröd, kaffe och kaka. Tillbehör bl.a. persiljeslungad potatis, syrad vitkål, tysk potatissallad, grönärtssallad och skysås. Gulaschgrytan saknar allergenuppgift.",
    "dishes": [
     {
-     "text": "Kebabkryddade karréflakes",
+     "text": "Hildas schnitzel på fläskkött, panerad (innehåller ägg, gluten)",
      "tags": [
       "fläsk"
      ]
     },
     {
-     "text": "Gyroskryddad kyckling",
+     "text": "Mustig gulaschgryta, kryddig köttgryta",
      "tags": []
     },
     {
-     "text": "Grönsaksgratäng (innehåller ägg, laktos)",
+     "text": "Rödbetspaj (innehåller ägg, gluten, laktos)",
      "tags": [
       "veg"
      ]
@@ -42,11 +42,11 @@
    "note": "Meny vecka 51. Torsdag: Jullunch – endast förbokningar.",
    "dishes": [
     {
-     "text": "Pannbiff med potatispuré, gräddsky och rårörda lingon",
+     "text": "Citronstekt kyckling med rostad potatis, tomatröra och parmesancrème",
      "tags": []
     },
     {
-     "text": "Dillbakad kummel med smörad potatis, citronrostad morot och sandefjordsås",
+     "text": "Laxfärsbiff med gräslökspotatis, sockerärtor och skaldjurssås",
      "tags": []
     },
     {
@@ -65,7 +65,7 @@
    "hours": "11–13.30",
    "url": "http://www.kvartersmenyn.se/rest/15335",
    "gluten": "fråga personalen",
-   "note": "Dagens meny finns via länken",
+   "note": "Dagens meny finns via länken. Salladsbuffé och tre rätter: grönt, fisk och kött/fågel.",
    "dishes": []
   },
   {
@@ -76,24 +76,26 @@
    "hours": "11–14.30",
    "url": "https://brorochbord.se/",
    "gluten": "fråga personalen",
-   "note": "Bohusgatan 15. Sallad, bröd, kaffe ingår.",
+   "note": "Bohusgatan 15. Sallad, bröd, kaffe ingår. Chokladpudding bjuds idag. Carbonarans innehåll anges inte – fråga om fläsk.",
    "dishes": [
     {
-     "text": "Wallenbergare med potatismos, gräddsås, lingon och ärtor",
+     "text": "Viltfärsbiff med råstekt potatis, kantarellsås och vinbärsgelé",
      "tags": []
     },
     {
-     "text": "Sprödbakad dagens fångst med västkustcrème, potatis och citron",
+     "text": "Smörstekt dagens fångst med kall rom- och dillsås, potatis, rostade rödbetor och citron",
      "tags": []
     },
     {
-     "text": "Köttgryta med curry, fläskkött, lök, paprika och grädde, med ris",
-     "tags": [
-      "fläsk"
-     ]
+     "text": "Kebabbuffé med kött, kyckling, pommes frites, sallad och dressing",
+     "tags": []
     },
     {
-     "text": "Vegetarisk lasagne",
+     "text": "Spaghetti carbonara",
+     "tags": []
+    },
+    {
+     "text": "Falafel med pommes frites, sallad och dressing",
      "tags": [
       "veg"
      ]
@@ -111,18 +113,20 @@
    "note": "Ullevigatan 17–19",
    "dishes": [
     {
-     "text": "Arancini med ragu på rotfrukter och smörbönor, rucola och grana padano (dagens vegetariska)",
+     "text": "Friterad brie med pumpapuré sötad med lönnsirap, örthummus och grönkålschips",
      "tags": [
       "veg"
      ]
     },
     {
-     "text": "Havets wallenbergare med skagenröra, potatispuré och dillrimmad gurka",
+     "text": "Brödstekt dagens fångst med dansk remouladsås, dillslungad potatis och grönkålschips",
      "tags": []
     },
     {
-     "text": "Kalvfärsbiff med pesto, gräddig tomatsås och palsternackstomp",
-     "tags": []
+     "text": "Nötfärsbiff med ragu på rökt sidfläsk, champinjoner och schalottenlök, rödvinssås och potatispuré",
+     "tags": [
+      "fläsk"
+     ]
     },
     {
      "text": "Caesarsallad",
@@ -138,17 +142,15 @@
    "hours": "11–13.30",
    "url": "https://www.ullevikonferens.se/restaurang/lunch/",
    "gluten": "fråga personalen",
-   "note": "Buffé med vegetarisk soppa och salladsbar. Ullevi Paradentrén, vån 2.",
+   "note": "Buffé. Ullevi Paradentrén, vån 2. Marängsviss på onsdagar. Seniorpris 119 kr 12.30–13.30.",
    "dishes": [
     {
-     "text": "Vitlöksbakad sejfilé med tomatsås och ris",
+     "text": "Fiskgratäng med räkor, dill och potatismos",
      "tags": []
     },
     {
-     "text": "Lunchkorv med potatismos och gurkmajonnäs",
-     "tags": [
-      "fläsk"
-     ]
+     "text": "Pasta Diablo med flagad parmesan",
+     "tags": []
     }
    ]
   },
@@ -160,30 +162,20 @@
    "hours": "11–13.30",
    "url": "https://matsmak.se/dagens-lunch/",
    "gluten": "fråga personalen",
-   "note": "Drakegatan 1. Menyn märker gluten med (G). Fiskrätten saknar G men står inte som glutenfri. Salladsbuffé, bröd, kaffe och kaka ingår.",
+   "note": "Drakegatan 1. Menyn märker gluten med (G); kycklinggrytan saknar G men står inte som glutenfri. Salladsbuffé, bröd, kaffe och kaka ingår. Paj med vaniljsås bjuds idag.",
    "dishes": [
     {
-     "text": "Lasagne al forno med krämig ostsås, tomat- och rödlökssallad, ruccola och riven hårdost (G, L)",
+     "text": "Kycklinggryta med currysås, wokade grönsaker och ris",
      "tags": []
     },
     {
-     "text": "Dagens fångst, kokt potatis, senapsmajo med dill och stekta grönsaker",
+     "text": "Gräddig fisksoppa med räkor, dill, aioli och vitlöksbröd (L, G)",
      "tags": []
     },
     {
-     "text": "Vegetariska köttbullar med pasta, tomatsås och stekta grönsaker (G)",
+     "text": "Gräddig jordärtskockssoppa med rostade rotsaker, aioli och vitlöksbröd (L, G)",
      "tags": [
       "veg"
-     ]
-    },
-    {
-     "text": "Hemmagjorda köttbullar (nötfärs) med potatismos, gräddsås, lingon och inlagd gurka (L), 149 kr",
-     "tags": []
-    },
-    {
-     "text": "Caesarsallad med kyckling och knaprig bacon (G), 149 kr",
-     "tags": [
-      "fläsk"
      ]
     }
    ]
@@ -193,37 +185,35 @@
    "section": "other",
    "walk": 7,
    "price": "139 kr",
-   "hours": "",
+   "hours": "11–14",
    "url": "https://samuithai.se/lunchbuffe/",
    "gluten": "fråga personalen",
-   "note": "Lunchbuffé med 6 rätter. Engelbrektsgatan 51.",
+   "note": "Lunchbuffé inkl. sallad, saft, kaffe och kakor. Engelbrektsgatan 51.",
    "dishes": [
     {
-     "text": "Röd curry-gryta med kyckling",
+     "text": "Massamancurry med kyckling",
      "tags": []
     },
     {
-     "text": "Kycklingspett med jordnötssås",
-     "tags": []
-    },
-    {
-     "text": "Pad nammanhoj med biff",
-     "tags": []
-    },
-    {
-     "text": "Wokade blandade grönsaker (vegansk)",
+     "text": "Pad Baigrapao med fläskfärs",
      "tags": [
-      "veg"
+      "fläsk"
      ]
     },
     {
-     "text": "Pad thai med grönsaker (vegetarisk)",
+     "text": "Wokade blandade grönsaker (vegan)",
      "tags": [
       "veg"
      ]
     },
     {
      "text": "Vegetariska vårrullar",
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "text": "Pat See Ew med grönsaker (vegetarisk)",
      "tags": [
       "veg"
      ]
@@ -235,18 +225,24 @@
    "section": "other",
    "walk": 7,
    "price": "160 kr",
-   "hours": "",
+   "hours": "11.30–15",
    "url": "https://www.berzeliusbar.se/lunch/",
    "gluten": "fråga personalen",
-   "note": "Södra vägen 20",
+   "note": "Södra vägen 20. Pyttens innehåll anges inte – fråga om fläsk.",
    "dishes": [
     {
-     "text": "Stekt lax med sandefjordssås, potatispuré och rostad broccoli",
+     "text": "Fisk- och skaldjurssoppa med crudité, räkor och vitlöksbröd",
      "tags": []
     },
     {
-     "text": "Schnitzel med kryddsmör, rostad potatis, citron och kålsallad",
+     "text": "Pytt i panna med stekt ägg och betor",
      "tags": []
+    },
+    {
+     "text": "Helstekt blomkål med brynt hasselnötssmör, friterad svartkål och potatispuré (veckans vegetariska)",
+     "tags": [
+      "veg"
+     ]
     }
    ]
   },
@@ -254,24 +250,22 @@
    "name": "Brasserie Lavette",
    "section": "other",
    "walk": 8,
-   "price": "",
-   "hours": "Lunch till 14",
+   "price": "145 kr",
+   "hours": "11–14",
    "url": "https://www.menydags.se/restaurang/brasserie-lavette",
    "gluten": "fråga personalen",
-   "note": "Södra vägen 30. Pris för dagens rätter framgår inte. Fasta rätter från 149 kr.",
+   "note": "Södra vägen 30. Sallad, kaffe och kaka ingår.",
    "dishes": [
     {
-     "text": "Fläskschnitzel med rödvinssås, Café de Paris-smör, potatis och ärtor",
-     "tags": [
-      "fläsk"
-     ]
-    },
-    {
-     "text": "Havets wallenbergare",
+     "text": "Friterad kyckling med kimchigurka, salladslök, sesam, ris och rostad chilimajonnäs",
      "tags": []
     },
     {
-     "text": "Bakade betor",
+     "text": "Havets Wallenbergare med krämig potatispuré, gröna ärtor, beurre blanc, citron och dill",
+     "tags": []
+    },
+    {
+     "text": "Bakade betor med getostkräm, ugnsbakade tomater, brynt smör, rostade hasselnötter och krispig svartkål",
      "tags": []
     }
    ]
@@ -280,26 +274,26 @@
    "name": "Aptitgården",
    "section": "other",
    "walk": 9,
-   "price": "130 kr",
+   "price": "",
    "hours": "10.30–14",
    "url": "https://aptitgarden.com/sv/",
    "gluten": "fråga personalen",
-   "note": "Vädursgatan 5",
+   "note": "Vädursgatan 5. Pris framgår inte på sidan.",
    "dishes": [
     {
-     "text": "Klassisk wallenbergare på kalvfärs med gräddsås, lingonsylt och kokt potatis",
+     "text": "Husets schnitzel med rödvinssås, gröna ärtor och stekt kulpotatis",
      "tags": []
     },
     {
-     "text": "Pocherad rödspättafilé med dillhollandaise och kokt potatis",
+     "text": "Sprödbakad kummelfilé med skirat smör och gröna ärtor",
      "tags": []
     },
     {
-     "text": "Pasta bolognese på nötfärs med grana padano och rucola",
+     "text": "Lasagne al forno med tomat- och rödlökssallad",
      "tags": []
     },
     {
-     "text": "Vegetarisk pasta pesto med grillade grönsaker",
+     "text": "Vegetarisk pasta pesto med grillade grönsaker, grana padano och ruccola",
      "tags": [
       "veg"
      ]
