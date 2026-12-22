@@ -1,44 +1,29 @@
 {
- "updated": "09:09",
- "day": "Måndag 21 december",
- "tips": "Julvecka: Matsmak och Aptitgården har julstängt, och Gaffelkonst har sista lunchen i morgon. Inget ställe märker någon rätt som glutenfri i dag – fråga personalen.",
+ "updated": "09:11",
+ "day": "Tisdag 22 december",
+ "tips": "Webbhämtningarna blockerades i dag, så listan är tunn. Gaffelkonst har sista lunchen före jul i dag med extra bjussig kakbuffé (stänger sedan till 7 januari). Matsmak har jul- och nyårsstängt till 11 januari.",
  "places": [
   {
    "name": "Hildas Restaurang",
    "section": "fav",
    "walk": 10,
    "price": "",
-   "hours": "11–14",
+   "hours": "",
    "url": "https://www.menydags.se/restaurang/hildas-restaurang/lunch",
    "gluten": "fråga personalen",
-   "note": "Lunchbuffé. Ingen meny publicerad för måndag (dagens meny hittades inte).",
+   "note": "Lunchbuffé. Dagens meny kunde inte hämtas i dag – se länken.",
    "dishes": []
   },
   {
    "name": "Glenn Ullevi",
    "section": "fav",
    "walk": 3,
-   "price": "145 kr",
+   "price": "fr. 139 kr",
    "hours": "11–13.30",
    "url": "https://www.glennsportsbar.se/ullevi/#Lunch%20Ullevi",
    "gluten": "fråga personalen",
-   "note": "Sidan visar fortfarande menyn för v 51 (inte uppdaterad för v 52) – rätterna nedan är måndagens från v 51 och kan ha ändrats.",
-   "dishes": [
-    {
-     "text": "Pannbiff med potatispuré, gräddsky och rårörda lingon",
-     "tags": []
-    },
-    {
-     "text": "Dillbakad kummel med smörad potatis, citronrostad morot och sandefjordsås",
-     "tags": []
-    },
-    {
-     "text": "Veckans vegetariska: Svamprisotto med kastanjecréme, fänkål- och äppelsallad samt rostade kastanjer",
-     "tags": [
-      "veg"
-     ]
-    }
-   ]
+   "note": "Glenns sida kunde inte hämtas i dag. Enligt Kvartersmenyns utskick för v 52 finns ingen lunchmatsedel tillgänglig – se länken eller fråga på plats.",
+   "dishes": []
   },
   {
    "name": "Gaffelkonst",
@@ -46,179 +31,14 @@
    "walk": 5,
    "price": "149 kr",
    "hours": "11–13.30",
-   "url": "http://www.kvartersmenyn.se/rest/15335",
+   "url": "https://www.gaffelkonst.se/",
    "gluten": "fråga personalen",
-   "note": "Inkl. smör, bröd, dryck, sallad, kaffe. Sista lunchen före jul är tisdag; öppnar igen torsdag 7 januari.",
+   "note": "Sista lunchen före jul – stängt från i morgon, öppnar igen torsdag 7 januari. Inkl. smör, bröd, dryck, sallad, kaffe.",
    "dishes": [
-    {
-     "text": "Rågbrödsbakad fångst med potatispuré, rödbetor, kapris, syrad grädde, brynt smör och örter",
-     "tags": []
-    },
-    {
-     "text": "Friterad falafel med rostad potatis, syrlig yoghurtsås, svartvinbärsmarinerad rödkål, rosésallad, smulad fetaost och persilja",
-     "tags": [
-      "veg"
-     ]
-    },
-    {
-     "text": "Kryddstekt kyckling med krämig potatis, rostad kycklingsky, svartvinbärsmarinerad rödkål, rosésallad och persilja",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "name": "Samui Thai Kitchen",
-   "section": "other",
-   "walk": 8,
-   "price": "139 kr",
-   "hours": "11–14",
-   "url": "https://samuithai.se/lunchbuffe/",
-   "gluten": "fråga personalen",
-   "note": "Lunchbuffé med 6 rätter inkl. sallad, saft, vatten, kaffe och kakor.",
-   "dishes": [
-    {
-     "text": "Rödcurrygryta med kyckling",
-     "tags": []
-    },
-    {
-     "text": "Kycklingspett med jordnötssås",
-     "tags": []
-    },
-    {
-     "text": "Pad Nammanhoj med biff",
-     "tags": []
-    },
-    {
-     "text": "Wokade blandade grönsaker (vegan)",
-     "tags": [
-      "veg"
-     ]
-    },
-    {
-     "text": "Pad Thai med grönsaker (vegetarisk)",
-     "tags": [
-      "veg"
-     ]
-    },
-    {
-     "text": "Veggi vårrullar",
-     "tags": [
-      "veg"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Brasserie Lavette",
-   "section": "other",
-   "walk": 11,
-   "price": "145 kr",
-   "hours": "11–14",
-   "url": "https://www.menydags.se/restaurang/brasserie-lavette",
-   "gluten": "fråga personalen",
-   "note": "Inkl. sallad, kaffe och kaka. Pris angivet för fläskschnitzeln.",
-   "dishes": [
-    {
-     "text": "Fläskschnitzel med rödvinssås, Café de Paris-smör, kapris- och anjoviskrossad potatis, ärtor, citron och persilja",
-     "tags": [
-      "fläsk"
-     ]
-    },
-    {
-     "text": "Panerad rödspätta med rökig lök- och äppleremouladsås, syrad rödlök, krossad potatis och citron",
-     "tags": []
-    },
-    {
-     "text": "Bakad blomkål med yuzu-bryntsmör, rödbeta, blomkålspuré med miso och Marcona-mandlar",
-     "tags": []
-    }
-   ]
-  },
-  {
-   "name": "Leir Mat & Möten",
-   "section": "other",
-   "price": "139 kr",
-   "hours": "11–14",
-   "url": "https://leirmatmoten.se/",
-   "gluten": "fråga personalen",
-   "note": "Veckonummer framgår inte av sidan.",
-   "dishes": [
-    {
-     "text": "Dagens vegetariska: Zucchinibiffar med melon- och avokadosallad, smashad potatis och grönkålschips",
-     "tags": [
-      "veg"
-     ]
-    },
-    {
-     "text": "Dagens fisk: Sotad lax med melon- och avokadosallad, smashad potatis och grönkålschips",
-     "tags": []
-    },
-    {
-     "text": "Dagens kött: Julbuffé på vårt vis",
-     "tags": []
-    },
-    {
-     "text": "Caesarsallad med bacon och grillad kyckling",
-     "tags": [
-      "fläsk"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Sofina Kök & Catering",
-   "section": "other",
-   "price": "137 kr",
-   "hours": "10–18",
-   "url": "https://www.menydags.se/restaurang/sofina-kok-och-catering",
-   "gluten": "fråga personalen",
-   "note": "Lorensbergsgatan 18. Lutfisken kostar 186 kr. Menyn anger allergener men ingen rätt är märkt glutenfri.",
-   "dishes": [
-    {
-     "text": "Stekt koljafilé med jordärtskockskokt vitvinssås, varmrökt sidfläsk, grönkål och örtslungad potatis",
-     "tags": [
-      "fläsk"
-     ]
-    },
-    {
-     "text": "Färsk tortellini à la panna med skinka, champinjoner och grana padano (innehåller gluten)",
-     "tags": [
-      "fläsk"
-     ]
-    },
-    {
-     "text": "Julens special: Lutfisk med grovkornig senapssås, grönärtpuré och dillslungad potatis",
-     "tags": []
-    },
-    {
-     "text": "Sofinas köttbullar med gräddsås, potatispuré och rårörda lingon (innehåller gluten)",
-     "tags": []
-    },
-    {
-     "text": "Martins vegetariska lasagne med spenat, tomat och tre sorters ost (innehåller gluten)",
-     "tags": [
-      "veg"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Sjöbaren Lorensberg",
-   "section": "other",
-   "price": "165 kr",
-   "hours": "11–14",
-   "url": "https://www.menydags.se/restaurang/sjobaren-lorensberg",
-   "gluten": "fråga personalen",
-   "note": "Fast meny – ingen dagens meny publicerad för v 52. Pris gäller dagens rätt.",
-   "dishes": [
-    {
-     "text": "Sjöbarens klassiker: Räksmörgås",
-     "tags": []
-    },
-    {
-     "text": "Sjöbarens klassiker: Fiskgratäng på torsk och räkor",
-     "tags": []
-    }
+    {"text": "Krämig gnocchi med ädelost, marinerad svartkål, hyvlat äpple och rostade valnötter", "tags": ["veg"]},
+    {"text": "Grillad lax med krossad potatis, senapskräm, marinerad svartkål, hyvlat äpple och rostade valnötter", "tags": []},
+    {"text": "Kryddstekt pluma med colcannonpotatis, tranbärssky och syrligt äppelmos smaksatt med pepparrot", "tags": ["fläsk"]},
+    {"text": "Extra bjussig kakbuffé", "tags": []}
    ]
   }
  ]
