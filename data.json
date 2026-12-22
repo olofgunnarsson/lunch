@@ -1,7 +1,7 @@
 {
- "updated": "09:31",
+ "updated": "11:14",
  "day": "Tisdag 22 december",
- "tips": "Gaffelkonst har sista lunchen före jul i dag med extra bjussig kakbuffé. Inget ställe märker någon rätt som glutenfri i dag – fråga personalen. Matsmak och Aptitgården har julstängt.",
+ "tips": "Sista chansen före jul på Gaffelkonst – med extra bjussig kakbuffé. Ingen källa märker någon rätt som glutenfri i dag, så fråga personalen. Matsmak och Aptitgården har julstängt till 11 januari.",
  "places": [
   {
    "name": "Hildas Restaurang",
@@ -11,7 +11,7 @@
    "hours": "11–14",
    "url": "https://www.menydags.se/restaurang/hildas-restaurang/lunch",
    "gluten": "fråga personalen",
-   "note": "Lunchbuffé. Ingen meny publicerad för tisdag (dagens meny hittades inte).",
+   "note": "Lunchbuffé. Ingen meny publicerad för tisdag eller resten av vecka 52 (dagens meny hittades inte).",
    "dishes": []
   },
   {
@@ -22,7 +22,7 @@
    "hours": "11–13.30",
    "url": "https://www.glennsportsbar.se/ullevi/#Lunch%20Ullevi",
    "gluten": "fråga personalen",
-   "note": "Sidan visar fortfarande menyn för v 51 (inte uppdaterad för v 52) – rätterna nedan är tisdagens från v 51 och kan ha ändrats. Kvartersmenyn anger ingen lunchmatsedel för v 52.",
+   "note": "Sidan visar fortfarande menyn för v 51 (inte v 52) – rätterna nedan är tisdagens från v 51 och kan ha ändrats. Kvartersmenyn anger ingen lunchmatsedel för v 52. Torsdag: jullunch, endast förbokningar (enligt v 51-menyn).",
    "dishes": [
     {
      "text": "Fläskschnitzel med timjanpotatis, rödvinssky och ansjovissmör",
@@ -75,12 +75,58 @@
    ]
   },
   {
+   "name": "Bror och Bord",
+   "section": "other",
+   "walk": 1,
+   "price": "135 kr",
+   "hours": "11–14.30",
+   "url": "https://www.kurrar.se/goteborg/bror-och-bord",
+   "gluten": "fråga personalen",
+   "note": "I samma hus (Bohusgatan 15). Meny enligt kurrar.se.",
+   "dishes": [
+    {
+     "text": "Raggmunkar med stekt fläsk och rårörda lingon",
+     "tags": [
+      "fläsk"
+     ]
+    },
+    {
+     "text": "Pocherad kolja i persiljesås med duchessepotatis",
+     "tags": []
+    },
+    {
+     "text": "Stekt fläsk med löksås och kokt potatis",
+     "tags": [
+      "fläsk"
+     ]
+    },
+    {
+     "text": "Spaghetti bolognese",
+     "tags": []
+    },
+    {
+     "text": "Tacobuffé med nötfärs samt vegetarisk sojafärs",
+     "tags": []
+    },
+    {
+     "text": "Hela veckan: Vegetarisk chili sin carne med ris",
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "text": "Hela veckan: Sprödbakad koljafilé med rom- och dillsås, potatis och citron",
+     "tags": []
+    }
+   ]
+  },
+  {
    "name": "Samui Thai Kitchen",
    "section": "other",
    "walk": 8,
    "price": "139 kr",
    "hours": "11–14",
-   "url": "https://samuithai.se/lunchbuffe/",
+   "url": "https://www.samuithai.se/lunchbuffe/",
    "gluten": "fråga personalen",
    "note": "Lunchbuffé med 6 rätter inkl. sallad, saft, vatten, kaffe och kakor.",
    "dishes": [
@@ -122,11 +168,11 @@
    "name": "Brasserie Lavette",
    "section": "other",
    "walk": 11,
-   "price": "145 kr",
+   "price": "",
    "hours": "11–14",
-   "url": "https://www.menydags.se/restaurang/brasserie-lavette",
+   "url": "https://www.menydags.se/restaurang/brasserie-lavette/lunch",
    "gluten": "fråga personalen",
-   "note": "Inkl. sallad, kaffe och kaka.",
+   "note": "Pris för dagens rätter framgick inte. Alltid på lunchen bl.a. pasta med krämig pesto (veg) 149 kr och köttbullar 189 kr.",
    "dishes": [
     {
      "text": "Wallenbergare med potatispuré, lingon, gröna ärtor och skirat smör",
@@ -137,7 +183,7 @@
      "tags": []
     },
     {
-     "text": "Bakad blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålspuré med miso, Marconamandlar och persilja",
+     "text": "Bakad blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålspuré med miso, krossade Marconamandlar och persilja",
      "tags": [
       "veg"
      ]
@@ -149,9 +195,9 @@
    "section": "other",
    "price": "139 kr",
    "hours": "11–14",
-   "url": "https://leirmatmoten.se/",
+   "url": "https://www.menydags.se/restaurang/leir-mat-och-moten/lunch",
    "gluten": "fråga personalen",
-   "note": "Menyn på sidan saknar datum – tisdagens rätter enligt sidan.",
+   "note": "Meny för vecka 52 enligt menydags.",
    "dishes": [
     {
      "text": "Dagens vegetariska: Rostad blomkål med potatispuré, brynt smör, hasselnötter och sauterade smörbönor",
@@ -172,6 +218,54 @@
      "tags": [
       "fläsk"
      ]
+    }
+   ]
+  },
+  {
+   "name": "Ullevi Restaurang Pylonen",
+   "section": "other",
+   "price": "129 kr",
+   "hours": "11–13.30",
+   "url": "https://www.menydags.se/restaurang/ullevi-restaurang-och-konferens",
+   "gluten": "fråga personalen",
+   "note": "Lunchbuffé inkl. sallad, bröd, dryck, kaffe och något sött. Plan 2, Paradentrén, Nya Ullevi. Köttbullar à la carte 150 kr.",
+   "dishes": [
+    {
+     "text": "Janssons frestelse",
+     "tags": []
+    },
+    {
+     "text": "Kycklingschnitzel med rödvinssås, persiljesmör och stekt potatis",
+     "tags": []
+    },
+    {
+     "text": "Veckans vegetariska: Vegoprinsar med senapssås",
+     "tags": [
+      "veg"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Berzelius Bar & Matsal",
+   "section": "other",
+   "price": "189–195 kr",
+   "hours": "11.30–15",
+   "url": "https://www.berzeliusbar.se/lunch/",
+   "gluten": "fråga personalen",
+   "note": "fast meny – veckomenyn på sidan gäller v. 51, så bara klassikerna visas.",
+   "dishes": [
+    {
+     "text": "Klassisk raggmunk (189 kr)",
+     "tags": []
+    },
+    {
+     "text": "Berzelius köttbullar (189 kr)",
+     "tags": []
+    },
+    {
+     "text": "Caesarsallad med kyckling (195 kr)",
+     "tags": []
     }
    ]
   }
