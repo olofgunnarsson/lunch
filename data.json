@@ -1,29 +1,46 @@
 {
- "updated": "09:11",
+ "updated": "09:31",
  "day": "Tisdag 22 december",
- "tips": "Webbhämtningarna blockerades i dag, så listan är tunn. Gaffelkonst har sista lunchen före jul i dag med extra bjussig kakbuffé (stänger sedan till 7 januari). Matsmak har jul- och nyårsstängt till 11 januari.",
+ "tips": "Gaffelkonst har sista lunchen före jul i dag med extra bjussig kakbuffé. Inget ställe märker någon rätt som glutenfri i dag – fråga personalen. Matsmak och Aptitgården har julstängt.",
  "places": [
   {
    "name": "Hildas Restaurang",
    "section": "fav",
    "walk": 10,
    "price": "",
-   "hours": "",
+   "hours": "11–14",
    "url": "https://www.menydags.se/restaurang/hildas-restaurang/lunch",
    "gluten": "fråga personalen",
-   "note": "Lunchbuffé. Dagens meny kunde inte hämtas i dag – se länken.",
+   "note": "Lunchbuffé. Ingen meny publicerad för tisdag (dagens meny hittades inte).",
    "dishes": []
   },
   {
    "name": "Glenn Ullevi",
    "section": "fav",
    "walk": 3,
-   "price": "fr. 139 kr",
+   "price": "145 kr",
    "hours": "11–13.30",
    "url": "https://www.glennsportsbar.se/ullevi/#Lunch%20Ullevi",
    "gluten": "fråga personalen",
-   "note": "Glenns sida kunde inte hämtas i dag. Enligt Kvartersmenyns utskick för v 52 finns ingen lunchmatsedel tillgänglig – se länken eller fråga på plats.",
-   "dishes": []
+   "note": "Sidan visar fortfarande menyn för v 51 (inte uppdaterad för v 52) – rätterna nedan är tisdagens från v 51 och kan ha ändrats. Kvartersmenyn anger ingen lunchmatsedel för v 52.",
+   "dishes": [
+    {
+     "text": "Fläskschnitzel med timjanpotatis, rödvinssky och ansjovissmör",
+     "tags": [
+      "fläsk"
+     ]
+    },
+    {
+     "text": "Pocherad spätta med örtstomp, syrad broccoli och vitvinssås",
+     "tags": []
+    },
+    {
+     "text": "Veckans vegetariska: Svamprisotto med kastanjecréme, fänkål- och äppelsallad samt rostade kastanjer",
+     "tags": [
+      "veg"
+     ]
+    }
+   ]
   },
   {
    "name": "Gaffelkonst",
@@ -31,14 +48,131 @@
    "walk": 5,
    "price": "149 kr",
    "hours": "11–13.30",
-   "url": "https://www.gaffelkonst.se/",
+   "url": "http://www.kvartersmenyn.se/rest/15335",
    "gluten": "fråga personalen",
    "note": "Sista lunchen före jul – stängt från i morgon, öppnar igen torsdag 7 januari. Inkl. smör, bröd, dryck, sallad, kaffe.",
    "dishes": [
-    {"text": "Krämig gnocchi med ädelost, marinerad svartkål, hyvlat äpple och rostade valnötter", "tags": ["veg"]},
-    {"text": "Grillad lax med krossad potatis, senapskräm, marinerad svartkål, hyvlat äpple och rostade valnötter", "tags": []},
-    {"text": "Kryddstekt pluma med colcannonpotatis, tranbärssky och syrligt äppelmos smaksatt med pepparrot", "tags": ["fläsk"]},
-    {"text": "Extra bjussig kakbuffé", "tags": []}
+    {
+     "text": "Krämig gnocchi med ädelost, marinerad svartkål, hyvlat äpple och rostade valnötter",
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "text": "Grillad lax med krossad potatis, senapskräm, marinerad svartkål, hyvlat äpple och rostade valnötter",
+     "tags": []
+    },
+    {
+     "text": "Kryddstekt pluma med colcannonpotatis, tranbärssky och syrligt äppelmos smaksatt med pepparrot",
+     "tags": [
+      "fläsk"
+     ]
+    },
+    {
+     "text": "Extra bjussig kakbuffé",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "name": "Samui Thai Kitchen",
+   "section": "other",
+   "walk": 8,
+   "price": "139 kr",
+   "hours": "11–14",
+   "url": "https://samuithai.se/lunchbuffe/",
+   "gluten": "fråga personalen",
+   "note": "Lunchbuffé med 6 rätter inkl. sallad, saft, vatten, kaffe och kakor.",
+   "dishes": [
+    {
+     "text": "Panengcurrygryta med kyckling",
+     "tags": []
+    },
+    {
+     "text": "Pad Medmamuang med fläsk",
+     "tags": [
+      "fläsk"
+     ]
+    },
+    {
+     "text": "Tom Yam med räkor",
+     "tags": []
+    },
+    {
+     "text": "Wokade blandade grönsaker (vegan)",
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "text": "Pad Mej med grönsaker (vegetarisk)",
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "text": "Veggi vårrullar",
+     "tags": [
+      "veg"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brasserie Lavette",
+   "section": "other",
+   "walk": 11,
+   "price": "145 kr",
+   "hours": "11–14",
+   "url": "https://www.menydags.se/restaurang/brasserie-lavette",
+   "gluten": "fråga personalen",
+   "note": "Inkl. sallad, kaffe och kaka.",
+   "dishes": [
+    {
+     "text": "Wallenbergare med potatispuré, lingon, gröna ärtor och skirat smör",
+     "tags": []
+    },
+    {
+     "text": "Panerad rödspätta med rökig lök- och äppelremouladsås, syrad rödlök, krossad potatis med örter och citron",
+     "tags": []
+    },
+    {
+     "text": "Bakad blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålspuré med miso, Marconamandlar och persilja",
+     "tags": [
+      "veg"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Leir Mat & Möten",
+   "section": "other",
+   "price": "139 kr",
+   "hours": "11–14",
+   "url": "https://leirmatmoten.se/",
+   "gluten": "fråga personalen",
+   "note": "Menyn på sidan saknar datum – tisdagens rätter enligt sidan.",
+   "dishes": [
+    {
+     "text": "Dagens vegetariska: Rostad blomkål med potatispuré, brynt smör, hasselnötter och sauterade smörbönor",
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "text": "Dagens fisk: Pocherad dagens fångst med skaldjurssås, potatispuré och dillgurka",
+     "tags": []
+    },
+    {
+     "text": "Dagens kött: Schnitzel med citron- och vitlökssmör, rödvinssås, rostad potatis, gröna ärtor och citron",
+     "tags": []
+    },
+    {
+     "text": "Caesarsallad med romansallad, caesardressing, bacon, grillad kyckling, krutonger och grana padano",
+     "tags": [
+      "fläsk"
+     ]
+    }
    ]
   }
  ]
