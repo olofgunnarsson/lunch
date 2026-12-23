@@ -3,41 +3,205 @@
  "day": "Onsdag 23 december",
  "tips": "Mellandagsläge: Glenn Ullevi, Gaffelkonst, Pylonen, Matsmak och Aptitgården har jul- eller lunchstängt, och Hildas har ingen meny publicerad. Ingen källa märker någon rätt som glutenfri i dag – fråga personalen.",
  "places": [
-  {"name": "Hildas Restaurang", "section": "fav", "walk": 10, "price": "", "hours": "11–14", "url": "https://www.menydags.se/restaurang/hildas-restaurang/lunch", "gluten": "fråga personalen", "note": "Lunchbuffé. Ingen meny publicerad för onsdag (vecka 52) – dagens meny hittades inte.", "dishes": []},
-  {"name": "Glenn Ullevi", "section": "fav", "walk": 3, "price": "145 kr", "hours": "11–13.30", "url": "https://www.glennsportsbar.se/ullevi/#Lunch%20Ullevi", "gluten": "fråga personalen", "note": "Ingen lunch vecka 52 – välkomna tillbaka 11/1. God jul & gott nytt år! (Rubriken på sidan säger fortfarande v 51.)", "dishes": []},
-  {"name": "Gaffelkonst", "section": "fav", "walk": 5, "price": "149 kr", "hours": "11–13.30", "url": "http://www.kvartersmenyn.se/rest/15335", "gluten": "fråga personalen", "note": "Stängt – ”Tack för i år, vi önskar en God jul & Gott slut på året.” Öppnar igen torsdag 7 januari (enligt Kvartersmenyns mejl v 52).", "dishes": []},
-  {"name": "Bror och Bord", "section": "other", "walk": 1, "price": "135 kr", "hours": "11–14.30", "url": "https://www.kurrar.se/goteborg/bror-och-bord", "gluten": "fråga personalen", "note": "I samma hus (Bohusgatan 15). Meny enligt kurrar.se (publicerad i förväg).", "dishes": [
-   {"text": "Pannbiff med löksås, potatismos och lingonsylt", "tags": []},
-   {"text": "Stekt dagens fångst med skagencremé, potatis och citron", "tags": []},
-   {"text": "Vegetarisk tryffelpasta med vin och svamp, toppad med pinjenötter", "tags": ["veg"]}
-  ]},
-  {"name": "Samui Thai Kitchen", "section": "other", "walk": 8, "price": "139 kr", "hours": "11–14", "url": "https://www.samuithai.se/lunchbuffe/", "gluten": "fråga personalen", "note": "Lunchbuffé med 6 rätter inkl. sallad, saft, vatten, kaffe och kakor.", "dishes": [
-   {"text": "Massamancurry med kyckling", "tags": []},
-   {"text": "Pad Baigrapao med fläskfärs", "tags": ["fläsk"]},
-   {"text": "Pad See Ew med grönsaker, vegetarisk", "tags": ["veg"]},
-   {"text": "Wokade blandade grönsaker, vegan", "tags": ["veg"]},
-   {"text": "Veggi vårrullar", "tags": ["veg"]}
-  ]},
-  {"name": "Brasserie Lavette", "section": "other", "walk": 11, "price": "", "hours": "11–14", "url": "https://www.menydags.se/restaurang/brasserie-lavette/lunch", "gluten": "fråga personalen", "note": "Pris för dagens rätter framgick inte. Alltid på lunchen bl.a. pasta med krämig pesto (veg) 149 kr och köttbullar 189 kr.", "dishes": [
-   {"text": "Citronstekt kycklinglår med dijonsås, timjan, krossad potatis och haricots verts", "tags": []},
-   {"text": "Panerad rödspätta med rökig lök- och äppelremoulad, syrad rödlök och krossad potatis med örter", "tags": []},
-   {"text": "Bakad blomkål med yuzu-brynt smör, rödbeta, misoblomkålpuré och Marcona-mandlar", "tags": ["veg"]}
-  ]},
-  {"name": "Leir Mat & Möten", "section": "other", "price": "139 kr", "hours": "11–14", "url": "https://www.menydags.se/restaurang/leir-mat-och-moten/lunch", "gluten": "fråga personalen", "note": "Ullevigatan 19. Meny för vecka 52 enligt menydags.", "dishes": [
-   {"text": "Vårrulle med friterad halloumi, rostad paprikakräm och brysselkål", "tags": ["veg"]},
-   {"text": "Panerad dagens fångst med dansk remouladsås, rågbröd, potatissallad och grillad citron", "tags": []},
-   {"text": "Viltfärsbiff med äppelgräddsås, smörstekt svamp, rostad palsternacka och potatispuré", "tags": []},
-   {"text": "Cesarsallad med bacon och grillad kyckling", "tags": ["fläsk"]}
-  ]},
-  {"name": "Blokk", "section": "other", "price": "140–150 kr", "hours": "11.30–14", "url": "https://www.kurrar.se/goteborg/blokk", "gluten": "fråga personalen", "note": "Tegnérsgatan 10. Meny enligt kurrar.se.", "dishes": [
-   {"text": "Kycklinglår med dragonsås, potatispuré och rostad lök (140 kr)", "tags": []},
-   {"text": "Asiatisk fiskgryta med koriander, krutonger, aioli och räkor (150 kr)", "tags": []},
-   {"text": "Tortelloni med fetaost, soltorkad tomat och valnötter (140 kr)", "tags": ["veg"]}
-  ]},
-  {"name": "Berzelius Bar & Matsal", "section": "other", "price": "189 kr", "hours": "11.30–15", "url": "https://www.berzeliusbar.se/lunch/", "gluten": "fråga personalen", "note": "fast meny – veckomenyn på sidan gäller v. 51, så bara klassikerna visas. Lunch utan slut 289 kr.", "dishes": [
-   {"text": "Raggmunk (189 kr)", "tags": []},
-   {"text": "Köttbullar (189 kr)", "tags": []},
-   {"text": "Caesarsallad med kyckling (195 kr)", "tags": []}
-  ]}
+  {
+   "name": "Hildas Restaurang",
+   "section": "fav",
+   "walk": 10,
+   "price": "",
+   "hours": "11–14",
+   "url": "https://www.menydags.se/restaurang/hildas-restaurang/lunch",
+   "gluten": "fråga personalen",
+   "note": "Lunchbuffé. Ingen meny publicerad för onsdag (vecka 52) – dagens meny hittades inte.",
+   "dishes": []
+  },
+  {
+   "name": "Glenn Ullevi",
+   "section": "fav",
+   "walk": 3,
+   "price": "145 kr",
+   "hours": "11–13.30",
+   "url": "https://www.glennsportsbar.se/ullevi/#Lunch%20Ullevi",
+   "gluten": "fråga personalen",
+   "note": "Ingen lunch vecka 52 – välkomna tillbaka 11/1. God jul & gott nytt år! (Rubriken på sidan säger fortfarande v 51.)",
+   "dishes": []
+  },
+  {
+   "name": "Gaffelkonst",
+   "section": "fav",
+   "walk": 5,
+   "price": "149 kr",
+   "hours": "11–13.30",
+   "url": "http://www.kvartersmenyn.se/rest/15335",
+   "gluten": "fråga personalen",
+   "note": "Stängt – ”Tack för i år, vi önskar en God jul & Gott slut på året.” Öppnar igen torsdag 7 januari (enligt Kvartersmenyns mejl v 52).",
+   "dishes": []
+  },
+  {
+   "name": "Bror och Bord",
+   "section": "other",
+   "walk": 1,
+   "price": "135 kr",
+   "hours": "11–14.30",
+   "url": "https://www.kurrar.se/goteborg/bror-och-bord",
+   "gluten": "fråga personalen",
+   "note": "I samma hus (Bohusgatan 15). Meny enligt kurrar.se (publicerad i förväg).",
+   "dishes": [
+    {
+     "text": "Pannbiff med löksås, potatismos och lingonsylt",
+     "tags": []
+    },
+    {
+     "text": "Stekt dagens fångst med skagencremé, potatis och citron",
+     "tags": []
+    },
+    {
+     "text": "Vegetarisk tryffelpasta med vin och svamp, toppad med pinjenötter",
+     "tags": [
+      "veg"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Samui Thai Kitchen",
+   "section": "other",
+   "walk": 8,
+   "price": "139 kr",
+   "hours": "11–14",
+   "url": "https://www.samuithai.se/lunchbuffe/",
+   "gluten": "fråga personalen",
+   "note": "Lunchbuffé med 6 rätter inkl. sallad, saft, vatten, kaffe och kakor.",
+   "dishes": [
+    {
+     "text": "Massamancurry med kyckling",
+     "tags": []
+    },
+    {
+     "text": "Pad Baigrapao med fläskfärs",
+     "tags": [
+      "fläsk"
+     ]
+    },
+    {
+     "text": "Pad See Ew med grönsaker, vegetarisk",
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "text": "Wokade blandade grönsaker, vegan",
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "text": "Veggi vårrullar",
+     "tags": [
+      "veg"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brasserie Lavette",
+   "section": "other",
+   "walk": 11,
+   "price": "",
+   "hours": "11–14",
+   "url": "https://www.menydags.se/restaurang/brasserie-lavette/lunch",
+   "gluten": "fråga personalen",
+   "note": "Pris för dagens rätter framgick inte. Alltid på lunchen bl.a. pasta med krämig pesto (veg) 149 kr och köttbullar 189 kr.",
+   "dishes": [
+    {
+     "text": "Citronstekt kycklinglår med dijonsås, timjan, krossad potatis och haricots verts",
+     "tags": []
+    },
+    {
+     "text": "Panerad rödspätta med rökig lök- och äppelremoulad, syrad rödlök och krossad potatis med örter",
+     "tags": []
+    },
+    {
+     "text": "Bakad blomkål med yuzu-brynt smör, rödbeta, misoblomkålpuré och Marcona-mandlar",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "name": "Leir Mat & Möten",
+   "section": "other",
+   "price": "139 kr",
+   "hours": "11–14",
+   "url": "https://www.menydags.se/restaurang/leir-mat-och-moten/lunch",
+   "gluten": "fråga personalen",
+   "note": "Ullevigatan 19. Meny för vecka 52 enligt menydags.",
+   "dishes": [
+    {
+     "text": "Vårrulle med friterad halloumi, rostad paprikakräm och brysselkål",
+     "tags": [
+      "veg"
+     ]
+    },
+    {
+     "text": "Panerad dagens fångst med dansk remouladsås, rågbröd, potatissallad och grillad citron",
+     "tags": []
+    },
+    {
+     "text": "Viltfärsbiff med äppelgräddsås, smörstekt svamp, rostad palsternacka och potatispuré",
+     "tags": []
+    },
+    {
+     "text": "Cesarsallad med bacon och grillad kyckling",
+     "tags": [
+      "fläsk"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Blokk",
+   "section": "other",
+   "price": "140–150 kr",
+   "hours": "11.30–14",
+   "url": "https://www.kurrar.se/goteborg/blokk",
+   "gluten": "fråga personalen",
+   "note": "Tegnérsgatan 10. Meny enligt kurrar.se.",
+   "dishes": [
+    {
+     "text": "Kycklinglår med dragonsås, potatispuré och rostad lök (140 kr)",
+     "tags": []
+    },
+    {
+     "text": "Asiatisk fiskgryta med koriander, krutonger, aioli och räkor (150 kr)",
+     "tags": []
+    },
+    {
+     "text": "Tortelloni med fetaost, soltorkad tomat och valnötter (140 kr)",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "name": "Berzelius Bar & Matsal",
+   "section": "other",
+   "price": "189 kr",
+   "hours": "11.30–15",
+   "url": "https://www.berzeliusbar.se/lunch/",
+   "gluten": "fråga personalen",
+   "note": "fast meny – veckomenyn på sidan gäller v. 51, så bara klassikerna visas. Lunch utan slut 289 kr.",
+   "dishes": [
+    {
+     "text": "Raggmunk (189 kr)",
+     "tags": []
+    },
+    {
+     "text": "Köttbullar (189 kr)",
+     "tags": []
+    },
+    {
+     "text": "Caesarsallad med kyckling (195 kr)",
+     "tags": []
+    }
+   ]
+  }
  ]
 }
