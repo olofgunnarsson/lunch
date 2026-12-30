@@ -1,55 +1,52 @@
 {
- "updated": "09:10",
- "day": "Tisdag 29 december",
- "tips": "Mellandagsläge: Glenn Ullevi, Gaffelkonst, Pylonen, Matsmak och Aptitgården har stängt, och Hildas har ingen meny publicerad. Ingen källa märker någon rätt som glutenfri i dag – fråga personalen.",
+ "updated": "09:20",
+ "day": "Onsdag 30 december",
+ "tips": "Mellandagsläge: Glenn Ullevi, Gaffelkonst, Pylonen, Matsmak och Aptitgården har stängt, och Hildas har ingen meny publicerad för onsdag. Ingen källa märker någon rätt som glutenfri i dag – fråga personalen.",
  "places": [
   {"name": "Hildas Restaurang", "section": "fav", "walk": 10, "price": "", "hours": "11–14",
    "url": "https://www.menydags.se/restaurang/hildas-restaurang/lunch", "gluten": "fråga personalen",
-   "note": "Lunchbuffé. Ingen meny publicerad för tisdag (vecka 53) – dagens meny hittades inte.", "dishes": []},
-  {"name": "Glenn Ullevi", "section": "fav", "walk": 3, "price": "", "hours": "",
+   "note": "Lunchbuffé. Ingen meny publicerad för onsdag (vecka 53) – dagens meny hittades inte.", "dishes": []},
+  {"name": "Glenn Ullevi", "section": "fav", "walk": 3, "price": "", "hours": "11.00–13.30",
    "url": "https://www.glennsportsbar.se/ullevi/#Lunch%20Ullevi", "gluten": "fråga personalen",
-   "note": "Ingen lunch – sidan anger lunchuppehåll i helgerna: ”Välkomna tillbaks 11/1”.", "dishes": []},
-  {"name": "Gaffelkonst", "section": "fav", "walk": 5, "price": "149 kr", "hours": "11–13.30",
+   "note": "Ingen lunch under helgerna – välkomna tillbaka 11/1. God Jul & Gott Nytt År!", "dishes": []},
+  {"name": "Gaffelkonst", "section": "fav", "walk": 5, "price": "149 kr", "hours": "11.00–13.30",
    "url": "http://www.kvartersmenyn.se/rest/15335", "gluten": "fråga personalen",
-   "note": "Stängt – enligt veckans meny (v. 53) öppnar de åter torsdag 7 januari.", "dishes": []},
-  {"name": "Bror och Bord", "section": "other", "walk": 1, "price": "135 kr", "hours": "11–14.30",
+   "note": "Stängt: ”Tack för i år” – öppnar åter torsdag 7 januari (enligt Kvartersmenyns mejl, vecka 53).", "dishes": []},
+  {"name": "Bror och Bord", "section": "other", "walk": 1, "price": "135 kr", "hours": "11.00–14.30",
    "url": "https://brorochbord.se/", "gluten": "fråga personalen",
-   "note": "Inkl. sallad, bröd, smör, vatten och kaffe. Stängt 31/12 och 1/1.",
+   "note": "Inkl. sallad, bröd, smör, kolsyrat vatten och kaffe. Dessert ingår i dag. Stängt torsdag och fredag, öppnar igen 4 januari.",
    "dishes": [
-    {"text": "Raggmunkar med stekt fläsk & rårörda lingon", "tags": ["fläsk"]},
-    {"text": "Pocherad dagens fångst i räksås med duchessepotatis", "tags": []},
-    {"text": "Stekt fläsk med löksås & kokt potatis", "tags": ["fläsk"]},
-    {"text": "Spaghetti bolognese", "tags": []},
-    {"text": "Tacobuffé – nötfärs samt vegetarisk sojafärs", "tags": []},
+    {"text": "Schnitzel med pommes frites, bearnaise och ärtor", "tags": []},
+    {"text": "Ugnstekt laxfilé med skagencrème, potatis och citron", "tags": []},
+    {"text": "Vegetarisk kantarellpasta med sparris, toppad med grana padano", "tags": ["veg"]},
     {"text": "Färdiga sallader", "tags": []}
    ]},
   {"name": "Samui Thai Kitchen", "section": "other", "walk": 8, "price": "139 kr", "hours": "11–14",
    "url": "https://www.samuithai.se/lunchbuffe/", "gluten": "fråga personalen",
-   "note": "Lunchbuffé med 6 rätter inkl. sallad, saft, vatten, kaffe & kakor.",
+   "note": "Lunchbuffé med 6 rätter inkl. sallad, saft, vatten, kaffe och kakor.",
    "dishes": [
-    {"text": "Panengcurrygryta med kyckling", "tags": []},
-    {"text": "Pad Medmamuang med fläsk", "tags": ["fläsk"]},
-    {"text": "Tom Yam med räkor", "tags": []},
+    {"text": "Massamancurry med kyckling", "tags": []},
+    {"text": "Pad Baigrapao med fläskfärs", "tags": ["fläsk"]},
     {"text": "Wokade blandade grönsaker (vegan)", "tags": ["veg"]},
-    {"text": "Pad Mej med grönsaker (vegetarisk)", "tags": ["veg"]},
-    {"text": "Veggi vårrullar", "tags": ["veg"]}
-   ]},
-  {"name": "Berzelius Bar & Matsal", "section": "other", "walk": 10, "price": "189–195 kr", "hours": "11.30–15",
-   "url": "https://www.berzeliusbar.se/lunch/", "gluten": "fråga personalen",
-   "note": "Fast meny – veckomenyn på sidan gäller v. 51, inte i dag.",
-   "dishes": [
-    {"text": "Berzelius klassiker: raggmunk (189 kr)", "tags": []},
-    {"text": "Berzelius klassiker: köttbullar (189 kr)", "tags": []},
-    {"text": "Berzelius klassiker: caesarsallad med kyckling (195 kr)", "tags": []}
+    {"text": "Veggi vårrullar", "tags": ["veg"]},
+    {"text": "Pad See Ew med grönsaker (vegetarisk)", "tags": ["veg"]}
    ]},
   {"name": "Brasserie Lavette", "section": "other", "walk": 11, "price": "145 kr", "hours": "11–14",
    "url": "https://www.menydags.se/restaurang/brasserie-lavette/lunch", "gluten": "fråga personalen",
-   "note": "Även fasta lunchrätter, t.ex. köttbullar 189 kr och moules frites 249 kr.",
+   "note": "Pris för bouillabaissen anges inte. Alltid på lunchen: köttbullar 189 kr, moules frites 249 kr, ryggbiff 285 kr, pasta med ragù 149 kr, pasta med krämig pesto (veg) 149 kr.",
    "dishes": [
     {"text": "Bouillabaisse – torsk, blåmusslor, räkor och potatis med saffransaioli och kryddade krutonger", "tags": []},
     {"text": "Bakad rotselleri – hasselnötter, picklad rotselleri, brynt sojasmör, spenat och krämig pumpa-polenta (145 kr)", "tags": ["veg"]},
-    {"text": "Kalvfärsbiffar – dill, friterad potatis, krämig spetskål och sky (145 kr)", "tags": []},
-    {"text": "Pasta med krämig pesto (fast rätt, 149 kr)", "tags": ["veg"]}
+    {"text": "Stekt kyckling – syrad kål, chilimajonnäs, gurkkimchi och ris (145 kr)", "tags": []}
+   ]},
+  {"name": "Leir Mat & Möten", "section": "other", "price": "139 kr", "hours": "11–14",
+   "url": "https://leirmatmoten.se/", "gluten": "fråga personalen",
+   "note": "Sidan anger inte vilken vecka menyn gäller – kan vara inaktuell, kontrollera på plats.",
+   "dishes": [
+    {"text": "Vegetariskt: vårrulle med friterad halloumi, rostad paprikakräm och brysselkål", "tags": ["veg"]},
+    {"text": "Fisk: panerad dagens fångst med dansk remouladsås, rågbröd, potatissallad och grillad citron", "tags": []},
+    {"text": "Kött: viltfärsbiff med äppelgräddsås, smörstekt svamp, rostad palsternacka och potatispuré", "tags": []},
+    {"text": "Caesarsallad med grillad kyckling och bacon", "tags": ["fläsk"]}
    ]}
  ]
 }
